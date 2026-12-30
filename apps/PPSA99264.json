@@ -6,9 +6,9 @@
   "description": "Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.",
   "license": "MIT",
   "author": "Lucas Oliveira",
-  "version": "v2.0.1-port.18",
+  "version": "v2.0.1-port.19",
   "source_repo": "https://github.com/lucasliet/BattleShip-remix",
-  "artifact_url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.18/BattleShip-Remix-ps5-PPSA99264.zip",
-  "sha256": "7fcbe01a2189554d32572b6cf8df6da040193b0f0ec91694b0dd05c50058f143",
-  "icon_url": "https://raw.githubusercontent.com/lucasliet/BattleShip-remix/v2.0.1-port.18/assets/icon-remix.png"
+  "artifact_url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.19/BattleShip-Remix-ps5-PPSA99264.zip",
+  "sha256": "3c814e6d7e07ed8856bf8e17b35898d20d7cc514c7eb5521eaf32dabbd801575",
+  "icon_url": "https://raw.githubusercontent.com/lucasliet/BattleShip-remix/v2.0.1-port.19/assets/icon-remix.png"
 }
